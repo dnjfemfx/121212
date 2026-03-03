@@ -1,0 +1,80 @@
+Uri: https://files.manuscdn.com/manus-space-dispatcher/spaceEditor-DPV-_I11.js
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\manus-space-dispatcher\spaceEditor-DPV-_I11.js
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXooxW4.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\bebasneue\v16\JTUSjIg69CK48gW7PXooxW4.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzjQ1eLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzjQ1eLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzkM1eLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzkM1eLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzrQyeLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzrQyeLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzztgyeLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzztgyeLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/notosanskr/v39/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzuoyeLQ.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\notosanskr\v39\PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzuoyeLQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyxSmxpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyxSmxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf
+Content Type: font/ttf
+
+Uri: https://manus-analytics.com/umami
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\umami
+Content Type: application/javascript
+
+Uri: https://plausible.io/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\js\script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js
+Content Type: application/javascript
+
+Uri: https://www.metaboxkr.com/
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\index.htm
+Content Type: text/html
+
+Uri: https://www.metaboxkr.com/assets/index-Co9HkUL4.css
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\assets\index-Co9HkUL4.css
+Content Type: text/css
+
+Uri: https://www.metaboxkr.com/assets/index-Dys0Zh-L.js
+File Name: C:\Downloaded Web Sites\www.metaboxkr.com\assets\index-Dys0Zh-L.js
+Content Type: text/javascript
+
